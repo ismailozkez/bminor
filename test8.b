@@ -1,0 +1,6 @@
+main: function integer () = {
+    i: integer;
+    for(i=0;i<10;i++) {
+        print i, "\n";
+    }
+}
